@@ -2,8 +2,8 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>miniconda3</id>
-    <version>4.10.3.20211017</version>
-    <title>Miniconda (Python 3.9)</title>
+    <version>25.9.1.3</version>
+    <title>Miniconda (Python 3.13)</title>
     <authors>Continuum Analytics</authors>
     <owners>Mike Chaliy, Mike Sarahan, Lite</owners>
     <licenseUrl>https://github.com/conda/conda/blob/master/LICENSE.txt</licenseUrl>

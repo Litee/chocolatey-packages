@@ -1,6 +1,4 @@
 ﻿$packageVersion = $env:chocolateyPackageVersion
-$url32 = 'PLACEHOLDER'
-$checksum32 = 'PLACEHOLDER'
 $url64 = 'PLACEHOLDER'
 $checksum64 = 'PLACEHOLDER'
 $ToolsDir = Get-ToolsLocation
@@ -57,9 +55,6 @@ else {
 Install-ChocolateyPackage `
     -PackageName 'miniconda3' `
     -InstallerType 'EXE'  `
-    -Url $url32 `
-    -Checksum $checksum32 `
-    -ChecksumType 'sha256' `
     -Url64 $url64 `
     -Checksum64 $checksum64 `
     -ChecksumType64 'sha256' `
